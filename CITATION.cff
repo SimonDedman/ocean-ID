@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "ocean-ID: one open platform for shark, ray, and marine-megafauna video analysis"
+abstract: >-
+  Concept, inventory, and figures for an open consortium platform for shark, ray, and
+  marine-megafauna video analysis (detection, tracking, classification, individual
+  identification, and validation), including an inventory of 59 computer-vision projects
+  compiled in October 2026. Presented at the European Elasmobranch Association meeting,
+  2026.
+authors:
+  - family-names: Dedman
+    given-names: Simon
+    orcid: "https://orcid.org/0000-0002-9108-972X"
+    affiliation: "Florida International University"
+repository-code: "https://github.com/SimonDedman/ocean-ID"
+license: CC-BY-4.0
+keywords:
+  - sharks
+  - rays
+  - computer vision
+  - BRUV
+  - marine megafauna
+  - open science
