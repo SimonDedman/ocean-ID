@@ -1,5 +1,7 @@
 # ocean-ID
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24731730.svg)](https://doi.org/10.5281/zenodo.24731730)
+
 **One open platform for shark, ray, and marine-megafauna video analysis.** A consortium, a benchmark dataset, and a build sprint, so that the detection, tracking, classification, individual-ID, and validation layers get built once, together, instead of once per lab.
 
 *Working name; the consortium concept note calls it the Open Marine Vision Network. Presented at the European Elasmobranch Association meeting (EEA 2026, 6 to 8 October 2026, online). Programme lead: Simon Dedman, Florida International University and Saving the Blue.*

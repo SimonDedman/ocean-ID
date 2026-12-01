@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
+doi: "10.5281/zenodo.24731730"
 title: "ocean-ID: one open platform for shark, ray, and marine-megafauna video analysis"
 abstract: >-
   Concept, inventory, and figures for an open consortium platform for shark, ray, and
